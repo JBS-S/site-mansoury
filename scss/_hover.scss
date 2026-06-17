@@ -1,0 +1,173 @@
+@use "sass:math";
+@use "_mixins.scss" as *;
+
+// ====ЗАГОТОВКА ХЕДЕР ОТ ЦЕНТРА==
+//    .menu__link {
+//       position: relative;
+//    }
+//    .menu__link::before {
+//       content: " ";
+//       position: absolute;
+//       block-size: toRem(2);
+//       inline-size: 0;
+//       background-color: #fff;
+//       inset-block-end: toRem(-5);
+//       inset-inline-start: 50%;
+//       will-change: transform, transleteX;
+//       transform: translateX(-50%);
+//       transition: inline-size 0.5s;
+//    }
+//    .menu__link:hover::before {
+//       inline-size: 100%;
+//    }
+
+// ====ЗАГОТОВКА ХЕДЕР ОТ КРАЯ==
+
+// .body-houses__link {
+//    position: relative;
+// }
+// .body-houses__link::before {
+//    content: " ";
+//    position: absolute;
+//    block-size: toRem(2);
+//    inline-size: 0;
+//    background-color: #000000;
+//    inset-block-end: toRem(-5);
+//    inset-inline-start: 0;
+//    transition: inline-size 0.5s;
+// }
+// .body-houses__link:hover::before {
+//    inline-size: 100%;
+// }
+
+//==========УБРАТЬ АРТЕФАКТ ПРИ SCALE====
+
+// .logo:hover {
+//    transform: translateZ(0) scale(1.1);
+// }
+
+// .logo {
+//    transform: translateZ(0) scale(1);
+//    transform-origin: center;
+//    will-change: transform;
+//    transition: transform 0.4s ease;
+// }
+
+//=======================================================================================================================================
+
+@media (any-hover: hover) and (any-pointer: fine) {
+   .social-list__link:hover::before {
+      color: #fff;
+      background-color: #666;
+   }
+   .contacts-top-header__link:hover {
+      color: #353535;
+      &::before {
+         color: #353535;
+      }
+   }
+   .logo:hover {
+      transform: translateZ(0) scale(1.08);
+   }
+
+   .menu__link {
+      position: relative;
+   }
+   .menu__link::before {
+      content: " ";
+      position: absolute;
+      block-size: toRem(2);
+      inline-size: 0;
+      background-color: #666;
+      inset-block-end: toRem(-5);
+      inset-inline-start: 50%;
+      will-change: transform, transleteX;
+      transform: translateX(-50%);
+      transition: inline-size 0.5s;
+   }
+   .menu__link:hover::before {
+      inline-size: 100%;
+   }
+
+   .auth-body-header__link:hover {
+      text-decoration: underline;
+   }
+   .actions-body-header__cart:hover,
+   .actions-body-header__search:hover {
+      border-color: #666;
+      background-color: #4c4c4c;
+      &::before {
+         color: #fff;
+      }
+   }
+
+   .menus-footer__list--row .menus-footer__item .menus-footer__link:hover::before {
+      color: #fff;
+      background-color: #666;
+      transform: translateZ(0) scale(1.05);
+   }
+   .menus-footer__list:not(.menus-footer__list--row) .menus-footer__link:hover {
+      text-decoration: underline;
+   }
+
+   .featured-products__button:hover {
+      background-color: #4fa4d5;
+      &::before {
+         transform: translateX(-50%);
+      }
+   }
+
+   .featured-products .slider-arrow:hover {
+      background-color: #717171;
+      &::before {
+         color: #fff;
+      }
+   }
+
+   .categories__card:hover .categories__image {
+      transform: translateZ(0) scale(1.1);
+   }
+
+   .item-products:hover {
+      background-color: #f0f0f0;
+   }
+   .item-products__label:hover {
+      background-color: #666;
+   }
+
+   .item-products__action:hover {
+      background-color: #666;
+      &::before {
+         color: #d72a48;
+      }
+   }
+
+   .item-products:hover .item-products__image {
+      transform: translateZ(0) scale(1.1);
+   }
+
+   .item-products__link-title:hover {
+      color: #000;
+   }
+
+   .item-products__add-to-cart:hover {
+      background-color: #4fa4d5;
+      &::before {
+         color: #000;
+      }
+   }
+
+   .banner__button:hover {
+      background-color: rgba(102, 102, 102, 0.6);
+      &::before {
+         transform: translateX(50%);
+      }
+   }
+}
+
+//========================================================================================================================================
+
+@media (any-hover: none), (any-pointer: coarse) {
+}
+
+//=======================================================================================================================================

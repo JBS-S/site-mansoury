@@ -1,0 +1,82 @@
+@font-face {
+   font-family: "iconfont";
+   src: url("../fonts/iconfonts/iconfont.woff2") format("woff2");
+   font-weight: normal;
+   font-style: normal;
+   font-display: block;
+}
+
+[class*="--icon-"]::before {
+   content: "";
+   font-family: "iconfont" !important;
+   font-style: normal;
+   font-weight: normal;
+   font-variant: normal;
+   text-transform: none;
+   line-height: 1;
+   /* Better Font Rendering =========== */
+   -webkit-font-smoothing: antialiased;
+   -moz-osx-font-smoothing: grayscale;
+}
+
+//========================================================================================
+
+:root {
+   --icon-usser: "\f000";
+   --icon-s-tw: "\f001";
+   --icon-s-inst: "\f002";
+   --icon-s-lin: "\f003";
+   --icon-shipping: "\f004";
+   --icon-shevron: "\f005";
+   --icon-s-fb: "\f006";
+   --icon-search: "\f007";
+   --icon-returns: "\f008";
+   --icon-phone: "\f009";
+   --icon-mail: "\f00a";
+   --icon-heart: "\f00b";
+   --icon-cart: "\f00c";
+   --icon-bag: "\f00d";
+}
+
+[class*="--icon-usser"]:before {
+   content: var(--icon-usser);
+}
+[class*="--icon-s-tw"]:before {
+   content: var(--icon-s-tw);
+}
+[class*="--icon-s-inst"]:before {
+   content: var(--icon-s-inst);
+}
+[class*="--icon-s-lin"]:before {
+   content: var(--icon-s-lin);
+}
+[class*="--icon-shipping"]:before {
+   content: var(--icon-shipping);
+}
+[class*="--icon-shevron"]:before {
+   content: var(--icon-shevron);
+}
+[class*="--icon-s-fb"]:before {
+   content: var(--icon-s-fb);
+}
+[class*="--icon-search"]:before {
+   content: var(--icon-search);
+}
+[class*="--icon-returns"]:before {
+   content: var(--icon-returns);
+}
+[class*="--icon-phone"]:before {
+   content: var(--icon-phone);
+}
+[class*="--icon-mail"]:before {
+   content: var(--icon-mail);
+}
+[class*="--icon-heart"]:before {
+   content: var(--icon-heart);
+}
+[class*="--icon-cart"]:before {
+   content: var(--icon-cart);
+}
+[class*="--icon-bag"]:before {
+   content: var(--icon-bag);
+}
